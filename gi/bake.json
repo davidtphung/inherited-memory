@@ -1,5 +1,5 @@
 {
   "version": 1, "size": 1024, "spp": 224, "bounces": 4,
   "origin": [-30,-3.92,-45], "step": 0.625, "grid": [173,25,145], "probeSamples": 320,
-  "triangles": 105964, "texels": 519648, "lights": 96, "meanGI": [0.0803405,0.0876008,0.115975]
+  "triangles": 108298, "texels": 519648, "lights": 96, "meanGI": [0.0803404,0.0876008,0.115975]
 }
